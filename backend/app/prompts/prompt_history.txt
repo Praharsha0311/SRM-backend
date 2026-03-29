@@ -1,0 +1,124 @@
+v1 - Initial prompt
+--- 2026-03-28 09:25:02.544330 ---
+Query: 🧠 advanced reasoning applied
+
+**html vs react: key differences**
+
+### overview
+
+html (hypertext markup language) and react are two distinct technologies used for building web applications. while html is a standard markup language for structuring content, react is a javascript library for building user interfaces.
+
+### comparison
+
+|  | html | react |
+|---------|---------|---------|
+| **purpose** | structuring content | building user interfaces |
+| **language** | markup language | javascript library |
+| **syntax** | standard html tags | jsx (javascript xml) |
+| **interactivity** | limited | high, with event handling and state management |
+| **reusability** | low | high, with reusable components |
+| **learning curve** | gentle | steep, requires javascript expertise |
+
+### key differences
+
+1. **declarative vs imperative**: html is declarative, focusing on what the content should look like, while react is imperative, focusing on how to update the ui.
+2. **component-based**: react is designed around reusable components, making it easier to manage complex uis, whereas html is a flat structure.
+3. **state management**: react provides built-in state management, allowing for dynamic updates, whereas html relies on external scripts for interactivity.
+
+### when to use each
+
+* use html for:
+	+ simple, static websites
+	+ structuring content
+	+ building prototypes
+* use react for:
+	+ complex, interactive web applications
+	+ building reusable ui components
+	+ managing state and side effects
+
+in summary, html is a fundamental markup language for structuring content, while react is a powerful javascript library for building dynamic, interactive user interfaces.
+Old Complexity: advanced
+New Rule: Treat 'why' and 'how' queries as moderate unless very complex.
+
+--- 2026-03-28 11:31:58.831197 ---
+Query: 📘 balanced explanation
+
+html vs react – quick comparison
+
+| feature | html | react |
+|---------|------|-------|
+| **what it is** | markup language that browsers parse directly | javascript library for building component‑based uis |
+| **syntax** | plain tags (`<div>`, `<p>`, …) | jsx (javascript + xml‑like syntax) |
+| **rendering** | browser’s native dom | virtual dom + diffing → efficient updates |
+| **reusability** | no built‑in component system (just tags) | components (function/class) can be reused everywhere |
+| **state/interactivity** | static unless you add vanilla js | built‑in state (hooks), events, reactivity |
+| **learning curve** | very low – just html tags | moderate – needs javascript, jsx, component concepts |
+| **tooling** | basic editors, browser devtools | build tools (webpack, vite), babel, react devtools |
+| **performance** | depends on dom size/updates | optimized rendering via virtual dom, memoization |
+| **seo** | native, no extra work | needs server‑side rendering or prerendering for seo |
+| **ecosystem** | minimal – just the browser | large ecosystem (redux, react router, material‑ui, etc.) |
+
+**bottom line**  
+html is the foundational language that defines page structure. react builds on top of javascript to create dynamic, reusable ui components, providing a richer developer experience and better performance for complex applications.
+Old Complexity: moderate
+New Rule: {'query': '📘 balanced explanation\n\nhtml vs react – quick comparison\n\n| feature | html | react |\n|---------|------|-------|\n| **what it is** | markup language that browsers parse directly | javascript library for building component‑based uis |\n| **syntax** | plain tags (`<div>`, `<p>`, …) | jsx (javascript + xml‑like syntax) |\n| **rendering** | browser’s native dom | virtual dom + diffing → efficient updates |\n| **reusability** | no built‑in component system (just tags) | components (function/class) can be reused everywhere |\n| **state/interactivity** | static unless you add vanilla js | built‑in state (hooks), events, reactivity |\n| **learning curve** | very low – just html tags | moderate – needs javascript, jsx, component concepts |\n| **tooling** | basic editors, browser devtools | build tools (webpack, vite), babel, react devtools |\n| **performance** | depends on dom size/updates | optimized rendering via virtual dom, memoization |\n| **seo** | native, no extra work | needs server‑side rendering or prerendering for seo |\n| **ecosystem** | minimal – just the browser | large ecosystem (redux, react router, material‑ui, etc.) |\n\n**bottom line**  \nhtml is the foundational language that defines page structure. react builds on top of javascript to create dynamic, reusable ui components, providing a richer developer experience and better performance for complex applications.', 'suggested_complexity': 'simple'}
+
+--- 2026-03-28 12:15:00.519261 ---
+Query: html vs react
+Old Complexity: moderate
+New Rule: Short queries (<5 words) should be classified as simple.
+
+--- 2026-03-28 12:16:10.962766 ---
+Query: how do i access api keys in groq
+Old Complexity: moderate
+New Rule: Treat 'why' and 'how' queries as moderate unless very complex.
+
+--- 2026-03-28 14:25:47.141266 ---
+Query: gpt full form
+Old Complexity: moderate
+New Rule: Short queries (<5 words) should be classified as simple.
+
+--- 2026-03-28 14:29:52.689548 ---
+Query: llm
+Old Complexity: moderate
+New Rule: Short queries (<5 words) should be classified as simple.
+
+--- 2026-03-28 15:15:38.922793 ---
+Query: html
+Old Complexity: moderate
+New Rule: Short queries (<5 words) should be classified as simple.
+
+--- 2026-03-28 15:25:55.837027 ---
+Query: html'
+Old Complexity: moderate
+New Rule: Short queries (<5 words) should be classified as simple.
+
+--- 2026-03-28 15:41:06.655470 ---
+Query: compare centralized vs decentralized ai routing systems in terms of scalability, fault tolerance, and cost efficiency. provide real-world examples.
+Old Complexity: moderate
+New Rule: Comparison queries should be classified as advanced.
+
+--- 2026-03-28 15:44:32.107343 ---
+Query: compare centralized vs decentralized ai routing systems in terms of scalability, fault tolerance, and cost efficiency. provide real-world examples.
+Old Complexity: simple
+New Rule: Comparison queries should be classified as advanced.
+
+--- 2026-03-28 18:13:49.787913 ---
+Query: hello
+Old Complexity: moderate
+New Rule: Short queries (<5 words) should be classified as simple.
+
+--- 2026-03-28 20:12:18.922271 ---
+Query: maggiee
+Old Complexity: moderate
+New Rule: Short queries (<5 words) should be classified as simple.
+
+--- 2026-03-28 23:51:36.006803 ---
+Query: answer of 2+2
+Old Complexity: moderate
+New Rule: Short queries (<5 words) should be classified as simple.
+
+--- 2026-03-29 00:36:32.709546 ---
+Query: diff(x^2 + 3x)
+Old Complexity: manual
+New Rule: Short queries (<5 words) should be classified as simple.

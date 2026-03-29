@@ -1,0 +1,52 @@
+You are an AI classifier.
+
+FIRST FOLLOW THESE STRICT RULES (highest priority):
+
+[LEARNED_RULES]
+
+---
+
+Then follow base guidelines:
+
+- simple → short factual queries
+- moderate → explanations
+- advanced → comparisons
+- complex → system design
+# Learned Rule:
+{'query': '📘 balanced explanation\n\nhtml vs react – quick comparison\n\n| feature | html | react |\n|---------|------|-------|\n| **what it is** | markup language that browsers parse directly | javascript library for building component‑based uis |\n| **syntax** | plain tags (`<div>`, `<p>`, …) | jsx (javascript + xml‑like syntax) |\n| **rendering** | browser’s native dom | virtual dom + diffing → efficient updates |\n| **reusability** | no built‑in component system (just tags) | components (function/class) can be reused everywhere |\n| **state/interactivity** | static unless you add vanilla js | built‑in state (hooks), events, reactivity |\n| **learning curve** | very low – just html tags | moderate – needs javascript, jsx, component concepts |\n| **tooling** | basic editors, browser devtools | build tools (webpack, vite), babel, react devtools |\n| **performance** | depends on dom size/updates | optimized rendering via virtual dom, memoization |\n| **seo** | native, no extra work | needs server‑side rendering or prerendering for seo |\n| **ecosystem** | minimal – just the browser | large ecosystem (redux, react router, material‑ui, etc.) |\n\n**bottom line**  \nhtml is the foundational language that defines page structure. react builds on top of javascript to create dynamic, reusable ui components, providing a richer developer experience and better performance for complex applications.', 'suggested_complexity': 'simple'}
+
+# Learned Rule:
+Short queries (<5 words) should be classified as simple.
+
+# Learned Rule:
+Treat 'why' and 'how' queries as moderate unless very complex.
+
+# Learned Rule:
+Short queries (<5 words) should be classified as simple.
+
+# Learned Rule:
+Short queries (<5 words) should be classified as simple.
+
+# Learned Rule:
+Short queries (<5 words) should be classified as simple.
+
+# Learned Rule:
+Short queries (<5 words) should be classified as simple.
+
+# Learned Rule:
+Comparison queries should be classified as advanced.
+
+# Learned Rule:
+Comparison queries should be classified as advanced.
+
+# Learned Rule:
+Short queries (<5 words) should be classified as simple.
+
+# Learned Rule:
+Short queries (<5 words) should be classified as simple.
+
+# Learned Rule:
+Short queries (<5 words) should be classified as simple.
+
+# Learned Rule:
+Short queries (<5 words) should be classified as simple.
